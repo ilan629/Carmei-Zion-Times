@@ -2,23 +2,23 @@
   "schema_version": 1,
   "shul": "Carmei Zion",
   "timezone": "Asia/Jerusalem",
-  "parasha": "שבת פרשת ויגש",
-  "erev_date": "2026-12-18",
-  "shabbat_date": "2026-12-19",
-  "candle_lighting": "16:20",
-  "havdala": "17:21",
+  "parasha": "שבת פרשת ויחי",
+  "erev_date": "2026-12-25",
+  "shabbat_date": "2026-12-26",
+  "candle_lighting": "16:23",
+  "havdala": "17:24",
   "shabbat": [
     {
       "key": "mincha_kabbalat_shabbat",
       "name": "Mincha & Kabbalat Shabbat",
       "day": "friday",
-      "time": "16:25"
+      "time": "16:28"
     },
     {
       "key": "shkia",
       "name": "Shkia",
       "day": "friday",
-      "time": "16:40"
+      "time": "16:43"
     },
     {
       "key": "shacharit_1",
@@ -36,7 +36,7 @@
       "key": "sof_zman_shma",
       "name": "Sof Zman Kriat Shma",
       "day": "saturday",
-      "time": "09:06"
+      "time": "09:10"
     },
     {
       "key": "shacharit_3",
@@ -66,7 +66,7 @@
       "key": "maariv_motzei_shabbat",
       "name": "Maariv",
       "day": "saturday",
-      "time": "17:21"
+      "time": "17:23"
     }
   ],
   "weekdays": [
@@ -74,14 +74,7 @@
       "key": "shacharit_1",
       "name": "Shacharit A",
       "days": [
-        "Sunday"
-      ],
-      "time": "06:10"
-    },
-    {
-      "key": "shacharit_1",
-      "name": "Shacharit A",
-      "days": [
+        "Sunday",
         "Tuesday",
         "Wednesday"
       ],
